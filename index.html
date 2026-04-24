@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sneakers World | Premium Store</title>
+
+    <!-- Meta tags for SEO & Professionalism -->
+    <meta name="description"
+        content="Sneakers World - The #1 destination for authentic sneakers in Tunisia. Over 200K followers.">
+    <meta name="keywords" content="sneakers, premium, sneakers world, exclusive footwear, tunisia sneakers">
+    <meta name="author" content="Sneakers World">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@300;400;500;600&family=Montserrat:wght@300;400;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/sneakersworldlogo.png">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cur"></div>
+    <div class="cursor-ring" id="curRing"></div>
+
+    <!-- HEADER -->
+    <header id="hdr">
+        <a href="#" class="logo-wrap" aria-label="Home">
+            <img class="logo-img" src="assets/images/sneakersworldlogo.png" alt="Sneakers World" />
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="desktop-nav">
+            <a href="#">NOUVEAUTÉS</a>
+            <a href="#">CHAUSSURES</a>
+            <a href="#">VÊTEMENTS</a>
+            <a href="#">ACCESSOIRES</a>
+        </nav>
+
+        <div class="header-right">
+            <button class="icon-btn search-trigger" aria-label="Rechercher">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+            </button>
+            <button class="icon-btn profile-trigger" aria-label="Profil">
+                <svg viewBox="0 0 24 24">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                    <circle cx="12" cy="7" r="4" />
+                </svg>
+            </button>
+
+            <!-- Hamburger Menu Icon -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="menu-inner">
+            <nav class="mobile-nav">
+                <a href="#" class="menu-link">NOUVEAUTÉS</a>
+                <a href="#" class="menu-link">CHAUSSURES</a>
+                <a href="#" class="menu-link">VÊTEMENTS</a>
+                <a href="#" class="menu-link">ACCESSOIRES</a>
+            </nav>
+
+            <div class="menu-footer">
+                <div class="menu-socials">
+                    <a href="https://www.instagram.com/sneakersworld913/" target="_blank">INSTAGRAM</a>
+                    <a href="https://www.tiktok.com/@sneakers.world4" target="_blank">TIKTOK</a>
+                </div>
+                <a href="#" class="menu-contact">CONTACTEZ-NOUS</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <main>
+        <section class="hero">
+            <!-- Background Abstract Lines -->
+            <div class="hero-bg">
+                <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <radialGradient id="rg1" cx="65%" cy="45%" r="40%">
+                            <stop offset="0%" stop-color="#cc1e1e" stop-opacity="0.09" />
+                            <stop offset="100%" stop-color="#cc1e1e" stop-opacity="0" />
+                        </radialGradient>
+                        <radialGradient id="rg2" cx="15%" cy="70%" r="35%">
+                            <stop offset="0%" stop-color="#cc1e1e" stop-opacity="0.05" />
+                            <stop offset="100%" stop-color="#cc1e1e" stop-opacity="0" />
+                        </radialGradient>
+                    </defs>
+                    <rect width="1440" height="900" fill="url(#rg1)" />
+                    <rect width="1440" height="900" fill="url(#rg2)" />
+                    <path d="M-100,680 Q320,180 720,400 T1600,280" stroke="rgba(204,30,30,0.07)" stroke-width="110"
+                        fill="none" />
+                    <path d="M-100,720 Q360,240 760,460 T1600,340" stroke="rgba(204,30,30,0.04)" stroke-width="50"
+                        fill="none" />
+                    <path d="M200,900 Q620,300 1020,500 T1600,180" stroke="rgba(140,140,140,0.025)" stroke-width="180"
+                        fill="none" />
+                    <path d="M-60,510 Q420,90 870,350 T1520,240" stroke="rgba(204,30,30,0.18)" stroke-width="0.8"
+                        fill="none" />
+                    <path d="M-60,530 Q420,110 870,370 T1520,260" stroke="rgba(204,30,30,0.08)" stroke-width="0.8"
+                        fill="none" />
+                    <path d="M10,620 Q520,140 920,400 T1520,310" stroke="rgba(255,255,255,0.04)" stroke-width="0.5"
+                        fill="none" />
+                    <path d="M1510,720 Q1010,200 610,460 T-110,310" stroke="rgba(255,255,255,0.03)" stroke-width="0.5"
+                        fill="none" />
+                    <pattern id="dots" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <circle cx="20" cy="20" r="0.8" fill="rgba(255,255,255,0.04)" />
+                    </pattern>
+                    <rect width="1440" height="900" fill="url(#dots)" />
+                </svg>
+            </div>
+
+            <!-- Hero Giant Logo Watermark -->
+            <div class="hero-giant-logo">
+                <img src="assets/images/sneakersworldlogo.png" alt="Sneakers World Watermark" />
+            </div>
+
+            <!-- Main Product Image -->
+            <div class="sneaker-wrap">
+                <img src="assets/images/hero_nb.png" alt="Sneakers World Premium Pair" />
+            </div>
+
+            <!-- Product Details -->
+            <div class="hero-content">
+                <div class="exclusive-badge">Collection Exclusive</div>
+                <h1 class="product-name">AIR<br />SNEAKERS<br /><em>MINIMAL</em></h1>
+                <p class="product-sub">Minimalist Luxury · Sélection 2026</p>
+
+                <div class="price-row">
+                    <span class="price-main">189DT</span>
+                    <span class="price-old">240DT</span>
+                    <span class="price-tag">–21%</span>
+                </div>
+
+                <p class="picker-label">Coloris — <span id="cwName" style="color:var(--white)">Pure White / Minimal</span></p>
+                <div class="color-dots">
+                    <div class="color-dot d1 active" onclick="setCW(this,'Pure White / Minimal')"></div>
+                    <div class="color-dot d2" onclick="setCW(this,'Classic White / Black')"></div>
+                    <div class="color-dot d3" onclick="setCW(this,'Navy Gold')"></div>
+                    <div class="color-dot d4" onclick="setCW(this,'Stealth Green')"></div>
+                </div>
+
+                <p class="size-label"><span>Pointure (EU)</span></p>
+                <div class="size-grid">
+                    <button class="sz out">36</button>
+                    <button class="sz" onclick="setSz(this)">37</button>
+                    <button class="sz" onclick="setSz(this)">38</button>
+                    <button class="sz active" onclick="setSz(this)">39</button>
+                    <button class="sz" onclick="setSz(this)">40</button>
+                    <button class="sz" onclick="setSz(this)">41</button>
+                    <button class="sz" onclick="setSz(this)">42</button>
+                    <button class="sz out">43</button>
+                    <button class="sz" onclick="setSz(this)">44</button>
+                </div>
+            </div>
+
+            <!-- Stats Bar -->
+            <div class="stats-bar">
+                <div class="stat">
+                    <div class="stat-n">48<span>h</span></div>
+                    <div class="stat-d">Fin du drop dans</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-n">1<span>,</span>200</div>
+                    <div class="stat-d">Paires sorties</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-n">974</div>
+                    <div class="stat-d">Déjà vendues</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-n">4<span>.9★</span></div>
+                    <div class="stat-d">Note clients</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY SNEAKERS WORLD? SECTION -->
+        <section class="trust-pillars reveal">
+            <h2 class="section-title">POURQUOI SNEAKERS WORLD ?</h2>
+            <div class="pillars-grid">
+                <!-- Premium Quality -->
+                <div class="feature-card">
+                    <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                            d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-7.714 2.143L11 21l-2.286-6.857L1 12l7.714-2.143L11 3z" />
+                    </svg>
+                    <h3 class="feature-title">Qualité Premium</h3>
+                    <p class="feature-desc">La destination n°1 pour les sneakers authentiques en Tunisie avec plus de 200K abonnés.</p>
+                </div>
+                <!-- Express Delivery -->
+                <div class="feature-card">
+                    <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                            d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                    <h3 class="feature-title">Livraison Express</h3>
+                    <p class="feature-desc">Livraison rapide dans les 24 gouvernorats tunisiens en 24-48 heures.</p>
+                </div>
+                <!-- Risk-Free Shopping -->
+                <div class="feature-card">
+                    <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                            d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                    <h3 class="feature-title">Achat sans risque</h3>
+                    <p class="feature-desc">Vérifiez vos sneakers avant de payer. Échange facile si la taille ne
+                        convient pas.</p>
+                </div>
+                <!-- Community Driven -->
+                <div class="feature-card">
+                    <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                            d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                    </svg>
+                    <h3 class="feature-title">Community Driven</h3>
+                    <p class="feature-desc">Rejoignez plus de 220,000 sneakerheads. Suivez notre aventure sur IG & TikTok.</p>
+                </div>
+            </div>
+
+            <!-- About Us Story -->
+            <div class="about-section reveal">
+                <h2 class="about-title">L'HISTOIRE DE SNEAKERS WORLD</h2>
+                <p class="about-text">
+                    Sneakers World est né de la passion pour la culture sneakers. Plus qu'une boutique, nous sommes
+                    une communauté dédiée à l'exclusivité et au style authentique.
+                </p>
+            </div>
+        </section>
+
+        <!-- INSTAGRAM FEED SECTION -->
+        <section class="instagram-section reveal">
+            <h2 class="section-title">SUR L'INSTA</h2>
+            <div class="ig-grid">
+                <a href="https://www.instagram.com/sneakersworld913/" target="_blank" class="ig-post">
+                    <img src="assets/images/ig1.png" alt="Sneakers World Lifestyle">
+                    <div class="ig-overlay"><svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg></div>
+                </a>
+                <a href="https://www.instagram.com/sneakersworld913/" target="_blank" class="ig-post">
+                    <img src="assets/images/ig2.png" alt="Sneakers World Lifestyle">
+                    <div class="ig-overlay"><svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg></div>
+                </a>
+                <a href="https://www.instagram.com/sneakersworld913/" target="_blank" class="ig-post">
+                    <img src="assets/images/ig3.png" alt="Sneakers World Lifestyle">
+                    <div class="ig-overlay"><svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg></div>
+                </a>
+                <a href="https://www.instagram.com/sneakersworld913/" target="_blank" class="ig-post">
+                    <img src="assets/images/ig4.png" alt="Sneakers World Lifestyle" style="filter: brightness(0.8);">
+                    <div class="ig-overlay"><svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                        </svg></div>
+                </a>
+            </div>
+            <a href="https://www.instagram.com/sneakersworld913/" target="_blank" class="ig-handle">@sneakersworld913</a>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <img src="assets/images/sneakersworldlogo.png" alt="Sneakers World" class="footer-logo">
+
+        <div class="social-links">
+            <a href="https://www.instagram.com/sneakersworld913/" class="social-icon" aria-label="Instagram" target="_blank"
+                rel="noopener">
+                <svg viewBox="0 0 24 24">
+                    <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                </svg>
+            </a>
+            <a href="https://www.tiktok.com/@sneakers.world4" class="social-icon" aria-label="TikTok"
+                target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24">
+                    <path
+                        d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.03 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.08z" />
+                </svg>
+            </a>
+            <a href="https://www.facebook.com/p/Sneakers-World-61575792262114/" class="social-icon" aria-label="Facebook" target="_blank"
+                rel="noopener">
+                <svg viewBox="0 0 24 24">
+                    <path
+                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                </svg>
+            </a>
+        </div>
+
+        <div class="footer-links">
+            <a href="#" class="footer-link">Accueil</a>
+            <a href="#" class="footer-link">chaussures</a>
+            <a href="#" class="footer-link">vêtements</a>
+            <a href="#" class="footer-link">accessoires</a>
+            <a href="#" class="footer-link">Contactez-nous</a>
+        </div>
+
+        <div class="copyright">
+            &copy; 2026 SNEAKERS WORLD. TOUS DROITS RÉSERVÉS.
+        </div>
+    </footer>
+
+    <!-- ORDER MODAL -->
+    <div class="modal-overlay" id="orderModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <h2 class="modal-title">FINALISER LA COMMANDE</h2>
+            <p class="modal-subtitle">Veuillez remplir vos informations pour confirmer l'achat.</p>
+            
+            <form id="orderForm" class="checkout-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Prénom</label>
+                        <input type="text" id="firstName" required placeholder="Ex: Ahmed">
+                    </div>
+                    <div class="form-group">
+                        <label>Nom</label>
+                        <input type="text" id="lastName" required placeholder="Ex: Mansour">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Numéro de téléphone</label>
+                    <input type="tel" id="phone" required placeholder="Ex: 55 123 456">
+                </div>
+                
+                <div class="form-group">
+                    <label>Adresse complète</label>
+                    <input type="text" id="address" required placeholder="Ex: 12 Rue de la Liberté, Ariana">
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="email" required placeholder="Ex: ahmed@email.com">
+                </div>
+
+                <button type="submit" class="confirm-btn">CONFIRMER SUR WHATSAPP</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- WHATSAPP CTA -->
+    <button class="wa-btn" id="orderBtnTrigger">
+        <svg class="wa-icon" viewBox="0 0 24 24" fill="white">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg>
+        Commander via WhatsApp
+    </button>
+
+    <!-- External Scripts -->
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>
